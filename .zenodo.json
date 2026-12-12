@@ -1,0 +1,24 @@
+{
+  "title": "NIST FIPS 186-5 P-256 and P-384 Zero-NOT Prime-Field Boolean Circuits (19 Circuits: P-256 ModMul 58,765A / AD=40, ModSqr 34,595A / AD=39; P-384 ModMul 108,459A, ModSqr 64,990A / AD=48)",
+  "upload_type": "software",
+  "description": "Nineteen verified zero-NOT {AND, XOR, XNOR} canonical prime-field Boolean circuits for NIST FIPS 186-5 P-256 (p = 2^256 - 2^224 + 2^192 + 2^96 - 1) and P-384 (p = 2^384 - 2^128 - 2^96 + 2^32 - 1), spanning low-AND Karatsuba and low-AND-depth carry-save Solinas reduction profiles, with formal Kissat 4.0.4 SAT equivalence proofs for all 6 linear-arithmetic Pareto pairs and a standalone zero-dependency verifier.",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash Research"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "NIST P-256",
+    "NIST P-384",
+    "FIPS 186-5",
+    "Solinas prime",
+    "elliptic curve cryptography",
+    "Boolean circuits",
+    "secure multi-party computation",
+    "garbled circuits",
+    "AND-depth",
+    "formal verification"
+  ]
+}

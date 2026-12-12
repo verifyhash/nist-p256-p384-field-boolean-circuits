@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use these verified NIST P-256 and P-384 Boolean circuits, please cite this repository."
+title: "NIST FIPS 186-5 P-256 and P-384 Zero-NOT Prime-Field Boolean Circuits"
+authors:
+  - name: "VerifyHash"
+license: MIT
+repository-code: "https://github.com/verifyhash/nist-p256-p384-field-boolean-circuits"
